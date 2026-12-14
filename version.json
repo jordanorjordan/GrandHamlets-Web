@@ -1,0 +1,21 @@
+{
+ "version": "2.15.1",
+ "build": "2.15.1-ad94b1c",
+ "commit": "ad94b1c",
+ "built": "2026-12-14T15:24:07Z",
+ "files": [
+  "build_info.json",
+  "index.apple-touch-icon.png",
+  "gh-2.15.1-ad94b1c.audio.position.worklet.js",
+  "gh-2.15.1-ad94b1c.audio.worklet.js",
+  "index.html",
+  "index.icon.png",
+  "gh-2.15.1-ad94b1c.js",
+  "gh-2.15.1-ad94b1c.pck",
+  "index.png",
+  "gh-2.15.1-ad94b1c.wasm",
+  "index.html",
+  "version.json",
+  ".nojekyll"
+ ]
+}
